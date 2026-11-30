@@ -1,0 +1,56 @@
+
+### Create a new job
+POST http://localhost:8080/api/jobs
+Content-Type: application/json
+
+{
+  "title": "Java Developer",
+  "requiredSkills": "Java, OOP, SQL, Spring Boot",
+  "description": "Looking for a Java developer with knowledge of Java and database management."
+}
+
+### Get all jobs
+GET http://localhost:8080/api/jobs
+
+
+### Extract text from uploaded PDF
+
+POST http://localhost:8080/api/resumes/extract-text
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="AkshitaRode_Resume_Credex.pdf"
+Content-Type: application/pdf
+
+< C:\Users\91860\Downloads\AkshitaRode_Resume_Credex.pdf
+--WebAppBoundary--
+
+###
+
+POST http://localhost:8080/api/candidates/upload
+Content-Type: multipart/form-data; boundary=WebAppBoundary
+
+--WebAppBoundary
+Content-Disposition: form-data; name="name"
+
+Akshita Rode
+--WebAppBoundary
+Content-Disposition: form-data; name="email"
+
+your-akshitarode@gmail.com
+--WebAppBoundary
+Content-Disposition: form-data; name="jobId"
+
+1
+--WebAppBoundary
+Content-Disposition: form-data; name="file"; filename="AkshitaRode_Resume_Credex.pdf"
+Content-Type: application/pdf
+
+< C:\Users\91860\Downloads\AkshitaRode_Resume_Credex.pdf
+--WebAppBoundary--
+
+
+
+###
+### Get ranked candidates for Job ID 1
+GET http://localhost:8080/api/candidates/job/1
