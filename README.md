@@ -189,13 +189,14 @@ GitHub: [akshitarode](https://github.com/akshitarode)
 [Resume Matcher & Ranking System](https://github.com/akshitarode/Resume-Matcher-and-Ranking-System)
 
 
+
 ## 📸 Project Screenshots
 
 ### 1. Dashboard
-![Dashboard](frontend/screenshots/Dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### 2. Upload Resume
-![Upload Resume](frontend/screenshots/Resume_Upload.png)
+![Resume Upload](screenshots/Resume_Upload.png)
 
 ### 3. Ranked Candidates
-![Ranked Candidates](frontend/screenshots/Candidate_Ranking.png)
+![Candidate Ranking](screenshots/Candidate_Ranking.png)
