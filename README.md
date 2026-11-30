@@ -192,16 +192,10 @@ GitHub: [akshitarode](https://github.com/akshitarode)
 ## 📸 Project Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](frontend/screenshots/Dashboard.png)
 
-### 2. Available Jobs
-![Available Jobs](screenshots/available-jobs.png)
+### 2. Upload Resume
+![Upload Resume](frontend/screenshots/Resume_Upload.png)
 
-### 3. Upload Resume
-![Upload Resume](screenshots/upload-resume.png)
-
-### 4. Ranked Candidates
-![Ranked Candidates](screenshots/ranked-candidates.png)
-
-### 5. Search and Filter
-![Search and Filter](screenshots/search-filter.png)
+### 3. Ranked Candidates
+![Ranked Candidates](frontend/screenshots/Candidate_Ranking.png)
